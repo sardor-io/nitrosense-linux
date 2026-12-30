@@ -1,0 +1,2 @@
+evdev:atkbd:dmi:bvn*:bvr*:bd*:svnAcer*:pnNitro*AN515-55*:*
+ KEYBOARD_KEY_f5=prog1
