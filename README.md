@@ -33,8 +33,8 @@ the app remembers these settings, but they do not change the hardware.
 ## Installation
 
 ```bash
-git clone https://github.com/sardor-io/Nitrosense-linux-.git
-cd Nitrosense-linux-
+git clone https://github.com/sardor-io/nitrosense-linux.git
+cd nitrosense-linux
 bash install.sh
 ```
 
